@@ -1,0 +1,138 @@
+* {
+    border: none;
+    border-radius: 8px;
+    font-family: "FiraCode Nerd Font";
+    font-size: 14px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(40, 40, 40, 0.8);
+    border-bottom: 2px solid rgba(160, 160, 160, 0.5);
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+#workspaces button {
+    padding: 5px;
+    margin: 0 5px;
+    border-radius: 10px;
+    background: transparent;
+    color: #ffffff;
+}
+
+#workspaces button.active {
+    background: linear-gradient(45deg, #c6b2f7, #fb4934);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#workspaces button.focused {
+    background-color: #5e81ac;
+    color: #ebcb8b;
+}
+
+#workspaces button.urgent {
+    background-color: #bf616a;
+    color: #ffffff;
+}
+
+#workspaces button:hover {
+    background: rgba(160, 160, 160, 0.2);
+}
+
+#mode {
+    background-color: #bf616a;
+    color: #ffffff;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 5px 10px;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#network,
+#pulseaudio,
+#tray {
+    padding: 0 10px;
+    margin: 5px 0px;
+    color: #ffffff;
+    border-radius: 10px;
+    background: linear-gradient(45deg, rgba(100, 100, 100, 0.2), rgba(150, 150, 150, 0.2));
+}
+
+#window,
+#workspaces {
+    margin: 0 10px;
+}
+
+#clock {
+    color: #87bdec;
+    background: linear-gradient(45deg, rgba(135, 189, 236, 0.3), rgba(198, 178, 247, 0.3));
+}
+
+#battery {
+    color: #a8e1cf;
+    background: linear-gradient(45deg, rgba(168, 225, 207, 0.3), rgba(162, 218, 151, 0.3));
+}
+
+#battery.charging, #battery.plugged {
+    color: #a3be8c;
+}
+
+#cpu {
+    color: #ecbeff;
+    background: linear-gradient(45deg, rgba(236, 190, 255, 0.3), rgba(240, 166, 238, 0.3));
+}
+
+#memory {
+    color: #fab1a0;
+    background: linear-gradient(45deg, rgba(250, 177, 160, 0.3), rgba(250, 200, 152, 0.3));
+}
+
+#disk {
+    color: #fa8d77;
+    background: linear-gradient(45deg, rgba(250, 141, 119, 0.3), rgba(247, 168, 137, 0.3));
+}
+
+#network {
+    color: #9cd1bb;
+    background: linear-gradient(45deg, rgba(156, 209, 187, 0.3), rgba(140, 217, 196, 0.3));
+}
+
+#network.disconnected {
+    background-color: #bf616a;
+}
+
+#pulseaudio {
+    color: #b48ead;
+    background: linear-gradient(45deg, rgba(180, 142, 173, 0.3), rgba(188, 151, 219, 0.3));
+}
+
+#pulseaudio.muted {
+    background-color: #a0a0a0;
+}
+
+#tray {
+    color: #ffffff;
+    background: linear-gradient(45deg, rgba(100, 100, 100, 0.3), rgba(150, 150, 150, 0.3));
+}
+
+#battery.warning {
+    color: #ebcb8b;
+    background-color: #bf616a;
+}
+
+#battery.critical {
+    color: #ffffff;
+    background-color: #bf616a;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+

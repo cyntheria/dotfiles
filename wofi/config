@@ -1,0 +1,9 @@
+width=600
+height=400
+location=center
+show=drun
+allow_markup=true
+no_actions=true
+no_cursor=true
+show_icons=true
+columns=1
